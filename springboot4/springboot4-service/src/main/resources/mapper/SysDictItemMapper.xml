@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.co.service.mapper.SysDictItemMapper">
+    
+    <!-- 根据字典编码查询字典项列表 -->
+    <select id="selectListByDictCode" resultType="org.co.framework.entity.SysDictItem">
+        SELECT * FROM sys_dict_item
+        WHERE dict_code = #{dictCode}
+          AND deleted = 0
+        ORDER BY sort ASC, id ASC
+    </select>
+    
+    <!-- 根据字典ID查询字典项列表 -->
+    <select id="selectListByDictId" resultType="org.co.framework.entity.SysDictItem">
+        SELECT * FROM sys_dict_item
+        WHERE dict_id = #{dictId}
+          AND deleted = 0
+        ORDER BY sort ASC, id ASC
+    </select>
+    
+</mapper>
+

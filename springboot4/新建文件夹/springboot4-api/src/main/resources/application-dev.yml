@@ -1,0 +1,16 @@
+# API 开发环境配置
+# 继承 application.yml 和 application-shared.yml 的配置
+
+# MyBatis Plus 开发环境配置
+# 使用 stdout 输出 SQL 日志，方便调试
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+# 日志配置
+logging:
+  level:
+    com.baomidou.mybatisplus: DEBUG
+    org.co.service.mapper: DEBUG
+    org.co.api: DEBUG
+

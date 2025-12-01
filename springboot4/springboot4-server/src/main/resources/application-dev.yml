@@ -1,0 +1,67 @@
+# 开发环境配置
+# 继承 application-shared.yml 的配置
+
+spring:
+  # MySQL 数据库配置（开发环境） http://103.112.98.127/
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://103.112.98.127:3306/sp4?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: sp4
+    password: tsh2dXSJ6rM6mRHt
+  # Redis 配置（开发环境）
+  # Redis 和 Redisson 共用此配置
+  # Redisson Spring Boot Starter 会自动使用 Spring Data Redis 的配置
+  data:
+    redis:
+      host: 103.112.98.127
+      port: 16379
+      password: redis_8CxS3e # Redis 密码，如果没有密码则留空
+      database: 0
+      timeout: 3000ms
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          min-idle: 0
+          max-wait: -1ms
+
+# MyBatis Plus 开发环境配置
+# 使用 stdout 输出 SQL 日志，方便调试
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+# CORS 跨域配置（开发环境）
+# 注意：开发环境使用 Vite 代理解决跨域，通常不需要启用 CORS
+# 如果直接访问后端 API（不使用 Vite 代理），可以启用此配置
+cors:
+  enabled: false  # 开发环境使用 Vite 代理，不需要 CORS
+  # 如果需要直接访问后端，可以启用以下配置
+  # enabled: true
+  # allowed-origins:
+  #   - "http://localhost:3000"
+  #   - "http://localhost:3001"
+  #   - "http://127.0.0.1:3000"
+  #   - "http://127.0.0.1:3001"
+
+# 开发环境可以设置较大的限流值，方便测试
+rate-limit:
+  enabled: true
+  global-ip:
+    limit: 1000  # 开发环境可以设置较大值
+    window: 60
+  login:
+    limit: 50    # 开发环境可以设置较大值
+    window: 60
+  register:
+    limit: 20    # 开发环境可以设置较大值
+    window: 60
+
+# 日志配置（开发环境）
+logging:
+  level:
+    root: DEBUG
+    org.co: DEBUG
+    org.springframework.web: DEBUG
+    com.baomidou.mybatisplus: DEBUG
+    org.co.service.mapper: DEBUG

@@ -1,0 +1,710 @@
+2025-12-01 01:43:12.358 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764528131, currentTime=1764528191, limit=1000, expireTime=70, args=[1764528131, 1764528191, 1000, 404525c1-1337-40b3-bf4c-bebf4d084a5f, 70]
+2025-12-01 01:43:12.358 [http-nio-8080-exec-1] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764528131, currentTime=1764528191, limit=1000, expireTime=70, args=[1764528131, 1764528191, 1000, bee8f55f-efed-4cc9-9e3b-3a19274e730b, 70]
+2025-12-01 01:43:36.782 [http-nio-8080-exec-10] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764528156, currentTime=1764528216, limit=1000, expireTime=70, args=[1764528156, 1764528216, 1000, 87041930-208b-4f7d-b487-743dc6ac3439, 70]
+2025-12-01 01:43:36.782 [http-nio-8080-exec-9] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764528156, currentTime=1764528216, limit=1000, expireTime=70, args=[1764528156, 1764528216, 1000, 77d7d4f3-5c03-4fdc-af16-98015c184c77, 70]
+2025-12-01 01:43:50.762 [http-nio-8080-exec-2] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764528170, currentTime=1764528230, limit=1000, expireTime=70, args=[1764528170, 1764528230, 1000, 1beb718c-f56e-4857-91da-44fd16b7aeee, 70]
+2025-12-01 01:43:50.762 [http-nio-8080-exec-3] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764528170, currentTime=1764528230, limit=1000, expireTime=70, args=[1764528170, 1764528230, 1000, a25291f3-b212-4410-b676-d32220e52bae, 70]
+2025-12-01 01:52:15.873 [http-nio-8080-exec-2] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764528675, currentTime=1764528735, limit=1000, expireTime=70, args=[1764528675, 1764528735, 1000, 1bb14369-c874-4bec-8a72-f3c678800f82, 70]
+2025-12-01 01:52:16.174 [http-nio-8080-exec-1] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764528676, currentTime=1764528736, limit=1000, expireTime=70, args=[1764528676, 1764528736, 1000, 459d0f19-3a67-4b46-a7d1-b5c99ddd5c34, 70]
+2025-12-01 01:56:29.942 [http-nio-8080-exec-5] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764528929, currentTime=1764528989, limit=1000, expireTime=70, args=[1764528929, 1764528989, 1000, 81fbfbe3-00c5-4fe4-ab1f-4da1955d9e81, 70]
+2025-12-01 01:56:29.942 [http-nio-8080-exec-10] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764528929, currentTime=1764528989, limit=1000, expireTime=70, args=[1764528929, 1764528989, 1000, ab0e67b9-633b-4ee5-9f8f-f230c65133ca, 70]
+2025-12-01 02:03:04.343 [http-nio-8080-exec-4] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764529324, currentTime=1764529384, limit=1000, expireTime=70, args=[1764529324, 1764529384, 1000, 96431338-77cc-48a3-be93-79292e8df07a, 70]
+2025-12-01 02:03:04.343 [http-nio-8080-exec-6] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764529324, currentTime=1764529384, limit=1000, expireTime=70, args=[1764529324, 1764529384, 1000, b14861e5-2a14-4c05-8663-83a22e066e4d, 70]
+2025-12-01 02:06:14.422 [http-nio-8080-exec-3] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764529514, currentTime=1764529574, limit=1000, expireTime=70, args=[1764529514, 1764529574, 1000, ff1a9df5-9d27-4c14-af93-5ce785f20993, 70]
+2025-12-01 02:18:01.103 [http-nio-8080-exec-7] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530221, currentTime=1764530281, limit=1000, expireTime=70, args=[1764530221, 1764530281, 1000, bd448bd3-b68e-485d-84f0-7c0d8e959a05, 70]
+2025-12-01 02:18:01.103 [http-nio-8080-exec-9] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530221, currentTime=1764530281, limit=1000, expireTime=70, args=[1764530221, 1764530281, 1000, 5a02da22-8f07-433f-91c4-d2264d3bcdb3, 70]
+2025-12-01 02:20:37.546 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530377, currentTime=1764530437, limit=1000, expireTime=70, args=[1764530377, 1764530437, 1000, 777cb06d-db30-422e-9c4d-c08543d1167f, 70]
+2025-12-01 02:20:37.546 [http-nio-8080-exec-1] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530377, currentTime=1764530437, limit=1000, expireTime=70, args=[1764530377, 1764530437, 1000, be815ac8-7139-4660-8d53-50b8d7741aa1, 70]
+2025-12-01 02:21:11.410 [http-nio-8080-exec-2] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530411, currentTime=1764530471, limit=1000, expireTime=70, args=[1764530411, 1764530471, 1000, d8718f90-0400-4d0b-b4d8-6ede8ccf01bd, 70]
+2025-12-01 02:21:11.410 [http-nio-8080-exec-10] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530411, currentTime=1764530471, limit=1000, expireTime=70, args=[1764530411, 1764530471, 1000, 8edc5e64-961b-4857-9880-f71112fb7122, 70]
+2025-12-01 02:21:11.508 [http-nio-8080-exec-4] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530411, currentTime=1764530471, limit=1000, expireTime=70, args=[1764530411, 1764530471, 1000, 7149a976-7116-4f24-9534-4660c9dbc814, 70]
+2025-12-01 02:21:11.508 [http-nio-8080-exec-6] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530411, currentTime=1764530471, limit=1000, expireTime=70, args=[1764530411, 1764530471, 1000, d758e3af-c662-41f1-a3a1-01a43f8a4e43, 70]
+2025-12-01 02:21:11.508 [http-nio-8080-exec-5] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530411, currentTime=1764530471, limit=1000, expireTime=70, args=[1764530411, 1764530471, 1000, 341686f2-8254-4481-8c0a-b7f88acd2fe0, 70]
+2025-12-01 02:21:46.746 [http-nio-8080-exec-7] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530446, currentTime=1764530506, limit=1000, expireTime=70, args=[1764530446, 1764530506, 1000, b5ad749d-d81e-48c9-b208-949f26dd98e9, 70]
+2025-12-01 02:21:46.746 [http-nio-8080-exec-3] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530446, currentTime=1764530506, limit=1000, expireTime=70, args=[1764530446, 1764530506, 1000, 2ba75c24-d335-420e-b7fa-39575a4eb744, 70]
+2025-12-01 02:21:51.395 [http-nio-8080-exec-9] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530451, currentTime=1764530511, limit=1000, expireTime=70, args=[1764530451, 1764530511, 1000, 69031701-c95f-438d-9100-e8c4d238e152, 70]
+2025-12-01 02:21:51.397 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530451, currentTime=1764530511, limit=1000, expireTime=70, args=[1764530451, 1764530511, 1000, 71cd717a-45b4-41a7-b347-fecb9e5699ae, 70]
+2025-12-01 02:21:51.488 [http-nio-8080-exec-4] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530451, currentTime=1764530511, limit=1000, expireTime=70, args=[1764530451, 1764530511, 1000, 45270ab7-cc64-4778-9b6e-7dcbfe3c8d9c, 70]
+2025-12-01 02:21:51.488 [http-nio-8080-exec-5] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530451, currentTime=1764530511, limit=1000, expireTime=70, args=[1764530451, 1764530511, 1000, 65b652f0-0498-4d11-8bbd-c02d9e3a5841, 70]
+2025-12-01 02:21:51.488 [http-nio-8080-exec-1] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530451, currentTime=1764530511, limit=1000, expireTime=70, args=[1764530451, 1764530511, 1000, 3f7b8b79-b1f5-45ac-8605-4d88f8b6f118, 70]
+2025-12-01 02:22:21.044 [http-nio-8080-exec-6] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530480, currentTime=1764530540, limit=1000, expireTime=70, args=[1764530480, 1764530540, 1000, fa9c35ba-d5e6-4c92-a8b0-f9d6ac2d1417, 70]
+2025-12-01 02:22:21.044 [http-nio-8080-exec-3] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530480, currentTime=1764530540, limit=1000, expireTime=70, args=[1764530480, 1764530540, 1000, 759204c0-a518-4d74-99d8-aaa29742336f, 70]
+2025-12-01 02:22:21.045 [http-nio-8080-exec-10] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530480, currentTime=1764530540, limit=1000, expireTime=70, args=[1764530480, 1764530540, 1000, fbc7c840-54a7-4602-a71c-75cf21e682fa, 70]
+2025-12-01 02:22:21.045 [http-nio-8080-exec-2] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530480, currentTime=1764530540, limit=1000, expireTime=70, args=[1764530480, 1764530540, 1000, e9e64d05-7beb-4fc9-af2c-dd0f68ae2f6b, 70]
+2025-12-01 02:22:24.419 [http-nio-8080-exec-7] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530484, currentTime=1764530544, limit=1000, expireTime=70, args=[1764530484, 1764530544, 1000, 3d7d0cee-b1bc-4104-ad5c-a0db616fd77a, 70]
+2025-12-01 02:22:30.319 [http-nio-8080-exec-5] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530490, currentTime=1764530550, limit=1000, expireTime=70, args=[1764530490, 1764530550, 1000, cbb13b1b-273b-4ab2-b457-62d40f09bbb1, 70]
+2025-12-01 02:22:30.319 [http-nio-8080-exec-1] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530490, currentTime=1764530550, limit=1000, expireTime=70, args=[1764530490, 1764530550, 1000, 7a3158f3-163a-4675-8497-67c4c18a9f43, 70]
+2025-12-01 02:22:39.024 [http-nio-8080-exec-4] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530498, currentTime=1764530558, limit=1000, expireTime=70, args=[1764530498, 1764530558, 1000, 373d3ba2-76e3-44b4-84e7-de0f19826bdf, 70]
+2025-12-01 02:22:43.009 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:register:ip:127.0.0.1, windowStart=1764530502, currentTime=1764530562, limit=20, expireTime=70, args=[1764530502, 1764530562, 20, 0d36002d-8ea3-43f4-bf4e-3aee8c56cf2d, 70]
+2025-12-01 02:22:43.159 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:org.co.controller.api.h5.H5UserController:register:ip:127.0.0.1, windowStart=1764530503, currentTime=1764530563, limit=3, expireTime=70, args=[1764530503, 1764530563, 3, b94d0159-6cd4-446b-b332-1e5d2534ed44, 70]
+2025-12-01 02:22:44.905 [http-nio-8080-exec-9] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530504, currentTime=1764530564, limit=1000, expireTime=70, args=[1764530504, 1764530564, 1000, e4c67c88-c959-4081-9628-6fdb16248662, 70]
+2025-12-01 02:28:56.153 [http-nio-8080-exec-2] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764530876, currentTime=1764530936, limit=1000, expireTime=70, args=[1764530876, 1764530936, 1000, 13efc4ae-009e-4444-937f-7db2ba2526cb, 70]
+2025-12-01 02:31:21.018 [http-nio-8080-exec-10] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531020, currentTime=1764531080, limit=1000, expireTime=70, args=[1764531020, 1764531080, 1000, c6a6999d-931f-4edd-bee5-3ce5917d57d5, 70]
+2025-12-01 02:31:35.956 [http-nio-8080-exec-6] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531035, currentTime=1764531095, limit=1000, expireTime=70, args=[1764531035, 1764531095, 1000, 338c997f-472d-4ecb-a8e7-ed114eae392d, 70]
+2025-12-01 02:31:37.942 [http-nio-8080-exec-3] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531037, currentTime=1764531097, limit=1000, expireTime=70, args=[1764531037, 1764531097, 1000, 1b1de880-0704-416a-8dad-79bcb91cb310, 70]
+2025-12-01 02:31:48.974 [http-nio-8080-exec-7] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531048, currentTime=1764531108, limit=1000, expireTime=70, args=[1764531048, 1764531108, 1000, 8d618daf-bae9-4a2d-aa91-3348775cd902, 70]
+2025-12-01 02:31:51.636 [http-nio-8080-exec-5] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531051, currentTime=1764531111, limit=1000, expireTime=70, args=[1764531051, 1764531111, 1000, 6094479a-cdf0-4a9a-9aa5-b2448d6f82a1, 70]
+2025-12-01 02:31:52.388 [http-nio-8080-exec-1] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531052, currentTime=1764531112, limit=1000, expireTime=70, args=[1764531052, 1764531112, 1000, 03928d6f-627b-412c-9f8c-c6c19d437f49, 70]
+2025-12-01 02:31:53.028 [http-nio-8080-exec-4] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531052, currentTime=1764531112, limit=1000, expireTime=70, args=[1764531052, 1764531112, 1000, b396de68-399b-42c4-881e-a041a602c43c, 70]
+2025-12-01 02:31:53.275 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531053, currentTime=1764531113, limit=1000, expireTime=70, args=[1764531053, 1764531113, 1000, 1f62b220-e5a2-4ca7-96cc-4b6191ec8083, 70]
+2025-12-01 02:31:53.495 [http-nio-8080-exec-9] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531053, currentTime=1764531113, limit=1000, expireTime=70, args=[1764531053, 1764531113, 1000, 2a6aebac-6ae6-49ba-bb00-3e109ad289fa, 70]
+2025-12-01 02:31:55.894 [http-nio-8080-exec-2] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531055, currentTime=1764531115, limit=1000, expireTime=70, args=[1764531055, 1764531115, 1000, fadfb3bc-26aa-479e-b500-ea1e9a6e2cde, 70]
+2025-12-01 02:32:37.647 [http-nio-8080-exec-10] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531097, currentTime=1764531157, limit=1000, expireTime=70, args=[1764531097, 1764531157, 1000, 635ce22a-db71-4988-81e7-723bb237974f, 70]
+2025-12-01 02:32:38.499 [http-nio-8080-exec-6] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531098, currentTime=1764531158, limit=1000, expireTime=70, args=[1764531098, 1764531158, 1000, 35f4649d-1833-41c0-95a6-868a0f433e81, 70]
+2025-12-01 02:32:42.153 [http-nio-8080-exec-3] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531102, currentTime=1764531162, limit=1000, expireTime=70, args=[1764531102, 1764531162, 1000, e3f0b6b4-0da4-425e-8df1-77d797edbfdb, 70]
+2025-12-01 02:35:28.967 [http-nio-8080-exec-7] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531268, currentTime=1764531328, limit=1000, expireTime=70, args=[1764531268, 1764531328, 1000, 205e07ad-6dd6-458c-859e-3b23b00946cf, 70]
+2025-12-01 02:35:34.005 [http-nio-8080-exec-5] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531273, currentTime=1764531333, limit=1000, expireTime=70, args=[1764531273, 1764531333, 1000, 43a0ae62-e24b-4cb3-9bd1-d87b8d7508aa, 70]
+2025-12-01 02:35:37.072 [http-nio-8080-exec-1] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531276, currentTime=1764531336, limit=1000, expireTime=70, args=[1764531276, 1764531336, 1000, 6e07b444-0318-4d87-834c-25060cfa4b95, 70]
+2025-12-01 02:35:49.034 [http-nio-8080-exec-4] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764531288, currentTime=1764531348, limit=1000, expireTime=70, args=[1764531288, 1764531348, 1000, a1f0ff69-a50a-41aa-a99a-30141794c13d, 70]
+2025-12-01 02:49:17.568 [http-nio-8080-exec-9] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764532097, currentTime=1764532157, limit=1000, expireTime=70, args=[1764532097, 1764532157, 1000, 7721cd4a-8791-4614-8c13-8bbe19470351, 70]
+2025-12-01 02:49:17.569 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764532097, currentTime=1764532157, limit=1000, expireTime=70, args=[1764532097, 1764532157, 1000, 8d5ac268-9a74-497b-a409-65daea4397d4, 70]
+2025-12-01 02:51:27.923 [http-nio-8080-exec-2] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764532227, currentTime=1764532287, limit=1000, expireTime=70, args=[1764532227, 1764532287, 1000, 4ee0828c-dca0-4003-b0b6-e558bc7adda4, 70]
+2025-12-01 02:51:28.081 [http-nio-8080-exec-2] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.mybatis.spring.MyBatisSystemException: 
+### Error querying database.  Cause: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:h5_news, columnName:deleted
+### The error may exist in org/co/service/mapper/NewsMapper.java (best guess)
+### The error may involve org.co.service.mapper.NewsMapper.selectList
+### The error occurred while executing a query
+### Cause: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:h5_news, columnName:deleted] with root cause
+com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:h5_news, columnName:deleted
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validUseIndex(IllegalSQLInnerInterceptor.java:248)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:291)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:296)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:296)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:260)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.processSelect(IllegalSQLInnerInterceptor.java:137)
+	at com.baomidou.mybatisplus.extension.parser.JsqlParserSupport.processParser(JsqlParserSupport.java:90)
+	at com.baomidou.mybatisplus.extension.parser.JsqlParserSupport.parserSingle(JsqlParserSupport.java:49)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.beforePrepare(IllegalSQLInnerInterceptor.java:118)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:102)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy198.prepare(Unknown Source)
+	at org.apache.ibatis.executor.SimpleExecutor.prepareStatement(SimpleExecutor.java:90)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:64)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:81)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy197.query(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.ibatis.plugin.Invocation.proceed(Invocation.java:61)
+	at org.co.config.interceptor.SlowSqlInterceptor.intercept(SlowSqlInterceptor.java:65)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy197.query(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	at jdk.proxy2/jdk.proxy2.$Proxy120.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:194)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:164)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:77)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:156)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:93)
+	at jdk.proxy2/jdk.proxy2.$Proxy208.selectList(Unknown Source)
+	at org.co.service.impl.NewsServiceImpl.getRecommendNewsList(NewsServiceImpl.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at org.co.service.impl.NewsServiceImpl$$SpringCGLIB$$0.getRecommendNewsList(<generated>)
+	at org.co.controller.api.h5.NewsController.getRecommendNewsList(NewsController.java:101)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.__invoke(StandardContextValve.java:77)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:41002)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2025-12-01 02:52:20.089 [http-nio-8080-exec-10] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764532280, currentTime=1764532340, limit=1000, expireTime=70, args=[1764532280, 1764532340, 1000, d4ef514c-3707-464a-8576-e8277be32dca, 70]
+2025-12-01 02:52:20.220 [http-nio-8080-exec-10] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.mybatis.spring.MyBatisSystemException: 
+### Error querying database.  Cause: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:h5_news, columnName:deleted
+### The error may exist in org/co/service/mapper/NewsMapper.java (best guess)
+### The error may involve org.co.service.mapper.NewsMapper.selectList
+### The error occurred while executing a query
+### Cause: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:h5_news, columnName:deleted] with root cause
+com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:h5_news, columnName:deleted
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validUseIndex(IllegalSQLInnerInterceptor.java:248)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:291)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:296)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:296)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:260)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.processSelect(IllegalSQLInnerInterceptor.java:137)
+	at com.baomidou.mybatisplus.extension.parser.JsqlParserSupport.processParser(JsqlParserSupport.java:90)
+	at com.baomidou.mybatisplus.extension.parser.JsqlParserSupport.parserSingle(JsqlParserSupport.java:49)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.beforePrepare(IllegalSQLInnerInterceptor.java:118)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:102)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy198.prepare(Unknown Source)
+	at org.apache.ibatis.executor.SimpleExecutor.prepareStatement(SimpleExecutor.java:90)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:64)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:81)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy197.query(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.ibatis.plugin.Invocation.proceed(Invocation.java:61)
+	at org.co.config.interceptor.SlowSqlInterceptor.intercept(SlowSqlInterceptor.java:65)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy197.query(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	at jdk.proxy2/jdk.proxy2.$Proxy120.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:194)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:164)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:77)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:156)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:93)
+	at jdk.proxy2/jdk.proxy2.$Proxy208.selectList(Unknown Source)
+	at org.co.service.impl.NewsServiceImpl.getRecommendNewsList(NewsServiceImpl.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at org.co.service.impl.NewsServiceImpl$$SpringCGLIB$$0.getRecommendNewsList(<generated>)
+	at org.co.controller.api.h5.NewsController.getRecommendNewsList(NewsController.java:101)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.__invoke(StandardContextValve.java:77)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:41002)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2025-12-01 13:07:36.179 [http-nio-8080-exec-6] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764569196, currentTime=1764569256, limit=1000, expireTime=70, args=[1764569196, 1764569256, 1000, dbaf9e49-1109-4185-bd1f-d34dbce45782, 70]
+2025-12-01 13:07:36.202 [http-nio-8080-exec-6] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.Error: Unresolved compilation problem: 
+	The method of() is undefined for the type List
+] with root cause
+java.lang.Error: Unresolved compilation problem: 
+	The method of() is undefined for the type List
+
+	at org.co.service.impl.SysUserServiceImpl.getRoleCodesByUserId(SysUserServiceImpl.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at org.co.service.impl.SysUserServiceImpl$$SpringCGLIB$$0.getRoleCodesByUserId(<generated>)
+	at org.co.config.interceptor.PermissionInterceptor.preHandle(PermissionInterceptor.java:89)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:145)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:957)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.__invoke(StandardContextValve.java:77)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:41002)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2025-12-01 13:13:14.209 [http-nio-8080-exec-1] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764569533, currentTime=1764569593, limit=1000, expireTime=70, args=[1764569533, 1764569593, 1000, b4e4b05d-0b46-4acb-a628-8dbe6153366d, 70]
+2025-12-01 13:13:14.209 [http-nio-8080-exec-3] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764569533, currentTime=1764569593, limit=1000, expireTime=70, args=[1764569533, 1764569593, 1000, 3f7961be-0173-4d4c-9dfb-a7094568b666, 70]
+2025-12-01 13:13:14.209 [http-nio-8080-exec-2] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764569533, currentTime=1764569593, limit=1000, expireTime=70, args=[1764569533, 1764569593, 1000, 9e713503-66dd-4b8e-99dc-74cc0ecacdf8, 70]
+2025-12-01 13:13:14.409 [http-nio-8080-exec-2] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.mybatis.spring.MyBatisSystemException: 
+### Error querying database.  Cause: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:h5_news, columnName:deleted
+### The error may exist in org/co/service/mapper/NewsMapper.java (best guess)
+### The error may involve org.co.service.mapper.NewsMapper.selectList
+### The error occurred while executing a query
+### Cause: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:h5_news, columnName:deleted] with root cause
+com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:h5_news, columnName:deleted
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validUseIndex(IllegalSQLInnerInterceptor.java:248)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:291)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:296)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:296)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:260)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.processSelect(IllegalSQLInnerInterceptor.java:137)
+	at com.baomidou.mybatisplus.extension.parser.JsqlParserSupport.processParser(JsqlParserSupport.java:90)
+	at com.baomidou.mybatisplus.extension.parser.JsqlParserSupport.parserSingle(JsqlParserSupport.java:49)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.beforePrepare(IllegalSQLInnerInterceptor.java:118)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:102)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy199.prepare(Unknown Source)
+	at org.apache.ibatis.executor.SimpleExecutor.prepareStatement(SimpleExecutor.java:90)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:64)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:81)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy198.query(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.ibatis.plugin.Invocation.proceed(Invocation.java:61)
+	at org.co.config.interceptor.SlowSqlInterceptor.intercept(SlowSqlInterceptor.java:65)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy198.query(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	at jdk.proxy2/jdk.proxy2.$Proxy119.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:194)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:164)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:77)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:156)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:93)
+	at jdk.proxy2/jdk.proxy2.$Proxy164.selectList(Unknown Source)
+	at org.co.service.impl.NewsServiceImpl.getRecommendNewsList(NewsServiceImpl.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at org.co.service.impl.NewsServiceImpl$$SpringCGLIB$$0.getRecommendNewsList(<generated>)
+	at org.co.controller.api.h5.NewsController.getRecommendNewsList(NewsController.java:103)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.__invoke(StandardContextValve.java:77)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:41002)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2025-12-01 13:13:58.970 [http-nio-8080-exec-4] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764569578, currentTime=1764569638, limit=1000, expireTime=70, args=[1764569578, 1764569638, 1000, 14638135-64e3-4591-80f5-bd82ea199d48, 70]
+2025-12-01 13:13:59.146 [http-nio-8080-exec-4] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.mybatis.spring.MyBatisSystemException: 
+### Error querying database.  Cause: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:h5_news, columnName:deleted
+### The error may exist in org/co/service/mapper/NewsMapper.java (best guess)
+### The error may involve org.co.service.mapper.NewsMapper.selectList
+### The error occurred while executing a query
+### Cause: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:h5_news, columnName:deleted] with root cause
+com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:h5_news, columnName:deleted
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validUseIndex(IllegalSQLInnerInterceptor.java:248)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:291)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:296)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:296)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:260)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.processSelect(IllegalSQLInnerInterceptor.java:137)
+	at com.baomidou.mybatisplus.extension.parser.JsqlParserSupport.processParser(JsqlParserSupport.java:90)
+	at com.baomidou.mybatisplus.extension.parser.JsqlParserSupport.parserSingle(JsqlParserSupport.java:49)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.beforePrepare(IllegalSQLInnerInterceptor.java:118)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:102)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy199.prepare(Unknown Source)
+	at org.apache.ibatis.executor.SimpleExecutor.prepareStatement(SimpleExecutor.java:90)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:64)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:81)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy198.query(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.ibatis.plugin.Invocation.proceed(Invocation.java:61)
+	at org.co.config.interceptor.SlowSqlInterceptor.intercept(SlowSqlInterceptor.java:65)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy198.query(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	at jdk.proxy2/jdk.proxy2.$Proxy119.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:194)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:164)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:77)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:156)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:93)
+	at jdk.proxy2/jdk.proxy2.$Proxy164.selectList(Unknown Source)
+	at org.co.service.impl.NewsServiceImpl.getRecommendNewsList(NewsServiceImpl.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at org.co.service.impl.NewsServiceImpl$$SpringCGLIB$$0.getRecommendNewsList(<generated>)
+	at org.co.controller.api.h5.NewsController.getRecommendNewsList(NewsController.java:103)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.__invoke(StandardContextValve.java:77)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:41002)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2025-12-01 13:17:21.666 [http-nio-8080-exec-6] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764569781, currentTime=1764569841, limit=1000, expireTime=70, args=[1764569781, 1764569841, 1000, 2ffc6ffd-0596-424d-a2dc-06892e2b2d2b, 70]
+2025-12-01 13:17:21.666 [http-nio-8080-exec-5] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764569781, currentTime=1764569841, limit=1000, expireTime=70, args=[1764569781, 1764569841, 1000, 9835ec35-7df1-4d18-8597-3bda03e99751, 70]
+2025-12-01 13:17:21.666 [http-nio-8080-exec-7] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764569781, currentTime=1764569841, limit=1000, expireTime=70, args=[1764569781, 1764569841, 1000, 78d6271d-2716-4f8e-b1b1-98f9689dca32, 70]
+2025-12-01 13:17:22.968 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:login:ip:127.0.0.1, windowStart=1764569782, currentTime=1764569842, limit=50, expireTime=70, args=[1764569782, 1764569842, 50, 11e9b935-d57c-4c17-aad0-537a8dd310a3, 70]
+2025-12-01 13:17:23.155 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:org.co.controller.api.h5.H5AuthController:login:ip:127.0.0.1, windowStart=1764569783, currentTime=1764569843, limit=5, expireTime=70, args=[1764569783, 1764569843, 5, 2f5aa699-de5d-4d08-84a0-e35a9f374b55, 70]
+2025-12-01 13:17:24.396 [http-nio-8080-exec-9] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764569784, currentTime=1764569844, limit=1000, expireTime=70, args=[1764569784, 1764569844, 1000, 0b4bf2e7-fab2-4b63-9b61-df3097697e8a, 70]
+2025-12-01 13:17:24.425 [http-nio-8080-exec-9] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.Error: Unresolved compilation problem: 
+	The method of() is undefined for the type List
+] with root cause
+java.lang.Error: Unresolved compilation problem: 
+	The method of() is undefined for the type List
+
+	at org.co.service.impl.SysUserServiceImpl.getRoleCodesByUserId(SysUserServiceImpl.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at org.co.service.impl.SysUserServiceImpl$$SpringCGLIB$$0.getRoleCodesByUserId(<generated>)
+	at org.co.config.interceptor.PermissionInterceptor.preHandle(PermissionInterceptor.java:89)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:145)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:957)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.__invoke(StandardContextValve.java:77)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:41002)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2025-12-01 13:17:27.961 [http-nio-8080-exec-2] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764569787, currentTime=1764569847, limit=1000, expireTime=70, args=[1764569787, 1764569847, 1000, 9643d8bc-8a5e-4467-a296-88f7075ce015, 70]
+2025-12-01 13:17:27.964 [http-nio-8080-exec-10] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764569787, currentTime=1764569847, limit=1000, expireTime=70, args=[1764569787, 1764569847, 1000, 8ce68dfe-fc9b-4e82-8eeb-ed6860d1b901, 70]
+2025-12-01 13:17:29.305 [http-nio-8080-exec-1] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:login:ip:127.0.0.1, windowStart=1764569789, currentTime=1764569849, limit=50, expireTime=70, args=[1764569789, 1764569849, 50, e037122b-e257-4cde-8177-91db8ef631b2, 70]
+2025-12-01 13:17:29.308 [http-nio-8080-exec-1] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.Error: Unresolved compilation problem: 
+	The method of() is undefined for the type List
+] with root cause
+java.lang.Error: Unresolved compilation problem: 
+	The method of() is undefined for the type List
+
+	at org.co.service.impl.SysUserServiceImpl.getRoleCodesByUserId(SysUserServiceImpl.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at org.co.service.impl.SysUserServiceImpl$$SpringCGLIB$$0.getRoleCodesByUserId(<generated>)
+	at org.co.config.interceptor.PermissionInterceptor.preHandle(PermissionInterceptor.java:89)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:145)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:957)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.__invoke(StandardContextValve.java:77)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:41002)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2025-12-01 13:35:42.826 [http-nio-8080-exec-7] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764570882, currentTime=1764570942, limit=1000, expireTime=70, args=[1764570882, 1764570942, 1000, 1e306ae9-4213-4f32-b477-038d4f7b6515, 70]
+2025-12-01 13:35:42.826 [http-nio-8080-exec-1] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764570882, currentTime=1764570942, limit=1000, expireTime=70, args=[1764570882, 1764570942, 1000, e831e18d-a66e-4c03-8745-c67443802a04, 70]
+2025-12-01 13:35:44.110 [http-nio-8080-exec-9] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:login:ip:127.0.0.1, windowStart=1764570883, currentTime=1764570943, limit=50, expireTime=70, args=[1764570883, 1764570943, 50, 26a9fd5b-326c-4cd8-9e9d-0a15f2320a8e, 70]
+2025-12-01 13:35:44.220 [http-nio-8080-exec-9] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.Error: Unresolved compilation problem: 
+	The method of() is undefined for the type List
+] with root cause
+java.lang.Error: Unresolved compilation problem: 
+	The method of() is undefined for the type List
+
+	at org.co.service.impl.SysUserServiceImpl.getRoleCodesByUserId(SysUserServiceImpl.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at org.co.service.impl.SysUserServiceImpl$$SpringCGLIB$$0.getRoleCodesByUserId(<generated>)
+	at org.co.config.interceptor.PermissionInterceptor.preHandle(PermissionInterceptor.java:89)
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:145)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:957)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.__invoke(StandardContextValve.java:77)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:41002)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2025-12-01 21:15:28.196 [http-nio-8080-exec-6] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:login:ip:127.0.0.1, windowStart=1764598468, currentTime=1764598528, limit=50, expireTime=70, args=[1764598468, 1764598528, 50, 02093c8d-bf26-4cf8-b435-01448918688b, 70]
+2025-12-01 21:15:42.408 [http-nio-8080-exec-6] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:org.co.controller.api.h5.H5AuthController:login:ip:127.0.0.1, windowStart=1764598481, currentTime=1764598541, limit=5, expireTime=70, args=[1764598481, 1764598541, 5, ac2d14b0-7b33-4552-b81e-efc6a4f96b70, 70]
+2025-12-01 21:15:50.544 [http-nio-8080-exec-5] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764598490, currentTime=1764598550, limit=1000, expireTime=70, args=[1764598490, 1764598550, 1000, 7b1f2e3b-274f-4b87-acf2-4eb117ca73ad, 70]
+2025-12-01 21:15:59.196 [http-nio-8080-exec-10] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764598498, currentTime=1764598558, limit=1000, expireTime=70, args=[1764598498, 1764598558, 1000, d8dec2a7-bc1a-457b-930d-dd3a4a56ca8d, 70]
+2025-12-01 21:15:59.196 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764598498, currentTime=1764598558, limit=1000, expireTime=70, args=[1764598498, 1764598558, 1000, 61a6d5ee-a584-490f-a028-8238822e74a4, 70]
+2025-12-01 21:15:59.197 [http-nio-8080-exec-2] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764598498, currentTime=1764598558, limit=1000, expireTime=70, args=[1764598498, 1764598558, 1000, 6383bd47-63f3-4af5-aa93-953dfa89c891, 70]
+2025-12-01 21:16:00.421 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:login:ip:127.0.0.1, windowStart=1764598500, currentTime=1764598560, limit=50, expireTime=70, args=[1764598500, 1764598560, 50, f6a0f524-744f-4925-a84a-bdf3eb224d1d, 70]
+2025-12-01 21:16:00.666 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:org.co.controller.api.h5.H5AuthController:login:ip:127.0.0.1, windowStart=1764598500, currentTime=1764598560, limit=5, expireTime=70, args=[1764598500, 1764598560, 5, 0bd7331b-2f3e-46c2-a356-a75df2845326, 70]
+2025-12-01 21:16:03.321 [http-nio-8080-exec-4] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764598503, currentTime=1764598563, limit=1000, expireTime=70, args=[1764598503, 1764598563, 1000, 4906e494-46cf-461f-8ee1-e4ebc231db15, 70]
+2025-12-01 21:24:29.982 [http-nio-8080-exec-7] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764599009, currentTime=1764599069, limit=1000, expireTime=70, args=[1764599009, 1764599069, 1000, 09e932d3-1dc5-471a-9946-55dc7a814097, 70]
+2025-12-01 21:24:29.987 [http-nio-8080-exec-1] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764599009, currentTime=1764599069, limit=1000, expireTime=70, args=[1764599009, 1764599069, 1000, 129cfd1f-c0f1-4546-81e2-f4160a6fd58e, 70]
+2025-12-01 22:36:18.748 [http-nio-8080-exec-9] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764603318, currentTime=1764603378, limit=1000, expireTime=70, args=[1764603318, 1764603378, 1000, e75dc1d8-fb52-46c1-a7a4-2d08e1680221, 70]
+2025-12-01 22:36:18.748 [http-nio-8080-exec-6] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764603318, currentTime=1764603378, limit=1000, expireTime=70, args=[1764603318, 1764603378, 1000, 696c16d4-4a4e-4d54-b140-f32188c1e2ba, 70]
+2025-12-01 23:36:44.828 [http-nio-8080-exec-5] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764606944, currentTime=1764607004, limit=1000, expireTime=70, args=[1764606944, 1764607004, 1000, 4115fcca-e753-43ff-9b38-88458b789b6d, 70]
+2025-12-01 23:36:44.828 [http-nio-8080-exec-2] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764606944, currentTime=1764607004, limit=1000, expireTime=70, args=[1764606944, 1764607004, 1000, fe9f5570-ee6b-4d86-b4ca-520a0cc73cf8, 70]
+2025-12-01 23:36:48.800 [http-nio-8080-exec-10] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764606948, currentTime=1764607008, limit=1000, expireTime=70, args=[1764606948, 1764607008, 1000, 2cdf3c15-b333-43a7-9118-934a6b48eeca, 70]
+2025-12-01 23:36:48.800 [http-nio-8080-exec-3] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764606948, currentTime=1764607008, limit=1000, expireTime=70, args=[1764606948, 1764607008, 1000, dddac4fb-5712-4475-9e57-b18d12cb6eed, 70]
+2025-12-01 23:36:57.051 [http-nio-8080-exec-4] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764606956, currentTime=1764607016, limit=1000, expireTime=70, args=[1764606956, 1764607016, 1000, 9e2c4e04-0846-4b56-9344-fad6e55e7ff2, 70]
+2025-12-01 23:36:57.051 [http-nio-8080-exec-8] ERROR org.co.framework.util.RateLimitUtil - 限流检查参数错误: key=rate_limit:global:ip:127.0.0.1, windowStart=1764606956, currentTime=1764607016, limit=1000, expireTime=70, args=[1764606956, 1764607016, 1000, a78e8a2c-575f-4401-8ab3-f226f0ded579, 70]

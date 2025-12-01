@@ -1,0 +1,66 @@
+# 生产环境配置
+# 继承 application-shared.yml 的配置
+
+spring:
+  # MySQL 数据库配置（生产环境）
+  # 注意：生产环境请修改为实际的数据库连接信息
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/springboot4?useUnicode=true&characterEncoding=utf8&useSSL=true&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=false
+    username: root
+    password: root  # 生产环境请修改为强密码
+  # Redis 配置（生产环境）
+  # Redis 和 Redisson 共用此配置
+  # Redisson Spring Boot Starter 会自动使用 Spring Data Redis 的配置
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: # 生产环境请设置 Redis 密码
+      database: 0
+      timeout: 3000ms
+      lettuce:
+        pool:
+          max-active: 16
+          max-idle: 8
+          min-idle: 4
+          max-wait: -1ms
+
+# MyBatis Plus 生产环境配置
+# 使用 slf4j 输出 SQL 日志
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl
+
+# CORS 跨域配置（生产环境）
+# 生产环境请修改为实际的前端域名
+cors:
+  enabled: true
+  allowed-origins:
+    - "https://admin.example.com"  # 请修改为实际的前端域名
+    - "https://www.example.com"   # 请修改为实际的前端域名
+  # 生产环境建议禁用凭证，提高安全性
+  allow-credentials: false
+
+# 生产环境限流配置（使用更严格的限流）
+rate-limit:
+  enabled: true
+  global-ip:
+    limit: 100   # 生产环境使用较小值
+    window: 60
+  login:
+    limit: 5     # 生产环境使用较小值，防止暴力破解
+    window: 60
+  register:
+    limit: 3     # 生产环境使用较小值，防止恶意注册
+    window: 60
+
+# 日志配置（生产环境）
+logging:
+  level:
+    root: INFO
+    org.co: INFO
+    org.springframework: WARN
+    com.baomidou.mybatisplus: INFO
+    org.co.service.mapper: INFO
+

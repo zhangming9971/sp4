@@ -1,0 +1,22 @@
+# 汇率API配置
+fund:
+  exchange-rate:
+    api:
+      # API提供商：coinGecko, exchangeRateApi, fixerIo
+      provider: coinGecko
+      # CoinGecko配置
+      coingecko:
+        enabled: true
+        # API密钥（可选，免费版不需要）
+        api-key: 
+      # ExchangeRate-API配置（备用）
+      exchange-rate-api:
+        enabled: false
+        api-key: 
+        base-url: https://v6.exchangerate-api.com/v6
+      # Fixer.io配置（备用）
+      fixer-io:
+        enabled: false
+        api-key: 
+        base-url: http://data.fixer.io/api
+

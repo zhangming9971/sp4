@@ -1,0 +1,259 @@
+2025-11-27 12:54:57.533 [main] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1923 ms (阈值: 1000 ms)
+超时时间: 923 ms
+Mapper 方法: org.co.service.mapper.SysUserMapper.selectList
+SQL 语句: SELECT id,username,password,nickname,avatar,email,phone,status,remark,version,tenant_id,deleted,create_time,update_time FROM sys_user WHERE deleted=0 AND (username = ?)
+SQL 参数: {"ew":{"paramNameValuePairs":{"MPGENVAL1":"admin"},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"username"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL2}"}],"groupBy":[],"having":[],"orderBy":[],"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})"},"entityClass":null,"sqlSelect":null,"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})","useAnnotationOrderBy":true,"sqlSet":null,"emptyOfNormal":false,"emptyOfEntity":true,"emptyOfWhere":false,"nonEmptyOfWhere":true,"nonEmptyOfNormal":true,"nonEmptyOfEntity":false,"customSqlSegment":"WHERE (username = #{ew.paramNameValuePairs.MPGENVAL1})","targetSql":"(username = ?)"},"param1":{"paramNameValuePairs":{"MPGENVAL2":"admin","MPGENVAL1":"admin"},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"username"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL3}"}],"groupBy":[],"having":[],"orderBy":[],"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})"},"entityClass":null,"sqlSelect":null,"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})","useAnnotationOrderBy":true,"sqlSet":null,"emptyOfNormal":false,"emptyOfEntity":true,"emptyOfWhere":false,"nonEmptyOfWhere":true,"nonEmptyOfNormal":true,"nonEmptyOfEntity":false,"customSqlSegment":"WHERE (username = #{ew.paramNameValuePairs.MPGENVAL1})","targetSql":"(username = ?)"}}
+执行异常: null
+记录时间: 2025-11-27 12:54:57
+===================================
+2025-11-27 12:59:16.803 [main] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1238 ms (阈值: 1000 ms)
+超时时间: 238 ms
+Mapper 方法: org.co.service.mapper.SysUserMapper.selectList
+SQL 语句: SELECT id,username,password,nickname,avatar,email,phone,status,remark,version,tenant_id,deleted,create_time,update_time FROM sys_user WHERE deleted=0 AND (username = ?)
+SQL 参数: {"ew":{"paramNameValuePairs":{"MPGENVAL1":"admin"},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"username"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL2}"}],"groupBy":[],"having":[],"orderBy":[],"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})"},"entityClass":null,"sqlSelect":null,"useAnnotationOrderBy":true,"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})","customSqlSegment":"WHERE (username = #{ew.paramNameValuePairs.MPGENVAL1})","nonEmptyOfNormal":true,"nonEmptyOfWhere":true,"targetSql":"(username = ?)","nonEmptyOfEntity":false,"emptyOfNormal":false,"emptyOfEntity":true,"emptyOfWhere":false,"sqlSet":null},"param1":{"paramNameValuePairs":{"MPGENVAL2":"admin","MPGENVAL1":"admin"},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"username"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL3}"}],"groupBy":[],"having":[],"orderBy":[],"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})"},"entityClass":null,"sqlSelect":null,"useAnnotationOrderBy":true,"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})","customSqlSegment":"WHERE (username = #{ew.paramNameValuePairs.MPGENVAL1})","nonEmptyOfNormal":true,"nonEmptyOfWhere":true,"targetSql":"(username = ?)","nonEmptyOfEntity":false,"emptyOfNormal":false,"emptyOfEntity":true,"emptyOfWhere":false,"sqlSet":null}}
+执行异常: null
+记录时间: 2025-11-27 12:59:16
+===================================
+2025-11-27 13:00:11.777 [main] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1197 ms (阈值: 1000 ms)
+超时时间: 197 ms
+Mapper 方法: org.co.service.mapper.SysUserMapper.selectList
+SQL 语句: SELECT id,username,password,nickname,avatar,email,phone,status,remark,version,tenant_id,deleted,create_time,update_time FROM sys_user WHERE deleted=0 AND (username = ?)
+SQL 参数: {"ew":{"paramNameValuePairs":{"MPGENVAL1":"admin"},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"username"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL2}"}],"groupBy":[],"having":[],"orderBy":[],"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})"},"entityClass":null,"sqlSelect":null,"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})","useAnnotationOrderBy":true,"nonEmptyOfWhere":true,"nonEmptyOfNormal":true,"targetSql":"(username = ?)","emptyOfEntity":true,"customSqlSegment":"WHERE (username = #{ew.paramNameValuePairs.MPGENVAL1})","emptyOfWhere":false,"nonEmptyOfEntity":false,"emptyOfNormal":false,"sqlSet":null},"param1":{"paramNameValuePairs":{"MPGENVAL2":"admin","MPGENVAL1":"admin"},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"username"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL3}"}],"groupBy":[],"having":[],"orderBy":[],"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})"},"entityClass":null,"sqlSelect":null,"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})","useAnnotationOrderBy":true,"nonEmptyOfWhere":true,"nonEmptyOfNormal":true,"targetSql":"(username = ?)","emptyOfEntity":true,"customSqlSegment":"WHERE (username = #{ew.paramNameValuePairs.MPGENVAL1})","emptyOfWhere":false,"nonEmptyOfEntity":false,"emptyOfNormal":false,"sqlSet":null}}
+执行异常: null
+记录时间: 2025-11-27 13:00:11
+===================================
+2025-11-27 13:17:34.147 [main] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1564 ms (阈值: 1000 ms)
+超时时间: 564 ms
+Mapper 方法: org.co.service.mapper.SysUserMapper.selectList
+SQL 语句: SELECT id,username,password,nickname,avatar,email,phone,status,remark,version,tenant_id,deleted,create_time,update_time FROM sys_user WHERE deleted=0 AND (username = ?)
+SQL 参数: {"ew":{"paramNameValuePairs":{"MPGENVAL1":"admin"},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"username"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL2}"}],"groupBy":[],"having":[],"orderBy":[],"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})"},"entityClass":null,"sqlSelect":null,"useAnnotationOrderBy":true,"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})","emptyOfWhere":false,"nonEmptyOfWhere":true,"emptyOfNormal":false,"nonEmptyOfNormal":true,"customSqlSegment":"WHERE (username = #{ew.paramNameValuePairs.MPGENVAL1})","nonEmptyOfEntity":false,"emptyOfEntity":true,"targetSql":"(username = ?)","sqlSet":null},"param1":{"paramNameValuePairs":{"MPGENVAL2":"admin","MPGENVAL1":"admin"},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"username"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL3}"}],"groupBy":[],"having":[],"orderBy":[],"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})"},"entityClass":null,"sqlSelect":null,"useAnnotationOrderBy":true,"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})","emptyOfWhere":false,"nonEmptyOfWhere":true,"emptyOfNormal":false,"nonEmptyOfNormal":true,"customSqlSegment":"WHERE (username = #{ew.paramNameValuePairs.MPGENVAL1})","nonEmptyOfEntity":false,"emptyOfEntity":true,"targetSql":"(username = ?)","sqlSet":null}}
+执行异常: null
+记录时间: 2025-11-27 13:17:34
+===================================
+2025-11-27 13:19:45.721 [main] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1324 ms (阈值: 1000 ms)
+超时时间: 324 ms
+Mapper 方法: org.co.service.mapper.SysUserMapper.selectList
+SQL 语句: SELECT id,username,password,nickname,avatar,email,phone,status,remark,version,tenant_id,deleted,create_time,update_time FROM sys_user WHERE deleted=0 AND (username = ?)
+SQL 参数: {"ew":{"paramNameValuePairs":{"MPGENVAL1":"admin"},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"username"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL2}"}],"groupBy":[],"having":[],"orderBy":[],"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})"},"entityClass":null,"sqlSelect":null,"useAnnotationOrderBy":true,"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})","nonEmptyOfEntity":false,"emptyOfNormal":false,"emptyOfWhere":false,"emptyOfEntity":true,"customSqlSegment":"WHERE (username = #{ew.paramNameValuePairs.MPGENVAL1})","nonEmptyOfWhere":true,"targetSql":"(username = ?)","nonEmptyOfNormal":true,"sqlSet":null},"param1":{"paramNameValuePairs":{"MPGENVAL2":"admin","MPGENVAL1":"admin"},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"username"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL3}"}],"groupBy":[],"having":[],"orderBy":[],"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})"},"entityClass":null,"sqlSelect":null,"useAnnotationOrderBy":true,"sqlSegment":"(username = #{ew.paramNameValuePairs.MPGENVAL1})","nonEmptyOfEntity":false,"emptyOfNormal":false,"emptyOfWhere":false,"emptyOfEntity":true,"customSqlSegment":"WHERE (username = #{ew.paramNameValuePairs.MPGENVAL1})","nonEmptyOfWhere":true,"targetSql":"(username = ?)","nonEmptyOfNormal":true,"sqlSet":null}}
+执行异常: null
+记录时间: 2025-11-27 13:19:45
+===================================
+2025-11-27 16:22:19.670 [task-13] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1690 ms (阈值: 1000 ms)
+超时时间: 690 ms
+Mapper 方法: org.co.service.mapper.SysAccessLogMapper.insert
+SQL 语句: INSERT INTO sys_access_log ( method, url, params, status_code, execution_time, ip, user_agent, referer, create_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ?, ? )
+SQL 参数: SysAccessLog(userId=null, username=null, method=GET, url=/admin/auth/permissions, params=_t=1764235336209, statusCode=500, executionTime=1592, ip=127.0.0.1, userAgent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36, referer=http://localhost:3000/dashboard)
+记录时间: 2025-11-27 16:22:19
+===================================
+2025-11-27 16:22:19.895 [task-12] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1925 ms (阈值: 1000 ms)
+超时时间: 925 ms
+Mapper 方法: org.co.service.mapper.SysErrorLogMapper.insert
+SQL 语句: INSERT INTO sys_error_log ( user_id, username, error_type, error_message, error_stack, method, url, params, ip, user_agent, handle_status, create_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ? )
+SQL 参数: SysErrorLog(userId=1, username=admin, errorType=MyBatisSystemException, errorMessage=
+### Error querying database.  Cause: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:sys_permission, columnName:user_id
+### The error may exist in file [D:\projeck-new\springboot4\springboot4\springboot4-service\target\classes\mapper\SysPermissionMapper.xml]
+### The error may involve org.co.service.mapper.SysPermissionMapper.selectPermissionsByUserId
+### The error occurred while executing a query
+### Cause: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:sys_permission, columnName:user_id, errorStack=org.mybatis.spring.MyBatisSystemException: 
+### Error querying database.  Cause: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:sys_permission, columnName:user_id
+### The error may exist in file [D:\projeck-new\springboot4\springboot4\springboot4-service\target\classes\mapper\SysPermissionMapper.xml]
+### The error may involve org.co.service.mapper.SysPermissionMapper.selectPermissionsByUserId
+### The error occurred while executing a query
+### Cause: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:sys_permission, columnName:user_id
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:101)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:347)
+	at jdk.proxy2/jdk.proxy2.$Proxy116.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:194)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:164)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:77)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:156)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:93)
+	at jdk.proxy2/jdk.proxy2.$Proxy122.selectPermissionsByUserId(Unknown Source)
+	at org.co.service.impl.SysPermissionServiceImpl.getMenuTreeByUserId(SysPermissionServiceImpl.java:48)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at org.co.service.impl.SysPermissionServiceImpl$$SpringCGLIB$$0.getMenuTreeByUserId(<generated>)
+	at org.co.controller.admin.AdminAuthController.getUserPermissions(AdminAuthController.java:110)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:96)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719)
+	at org.co.controller.admin.AdminAuthController$$SpringCGLIB$$0.getUserPermissions(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.__invoke(StandardContextValve.java:77)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:41002)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: com.baomidou.mybatisplus.core.exceptions.MybatisPlusException: 非法SQL，SQL未使用到索引, table:sys_permission, columnName:user_id
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validUseIndex(IllegalSQLInnerInterceptor.java:248)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:291)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:296)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:296)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:296)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:296)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.validWhere(IllegalSQLInnerInterceptor.java:260)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.processSelect(IllegalSQLInnerInterceptor.java:137)
+	at com.baomidou.mybatisplus.extension.parser.JsqlParserSupport.processParser(JsqlParserSupport.java:90)
+	at com.baomidou.mybatisplus.extension.parser.JsqlParserSupport.parserSingle(JsqlParserSupport.java:49)
+	at com.baomidou.mybatisplus.extension.plugins.inner.IllegalSQLInnerInterceptor.beforePrepare(IllegalSQLInnerInterceptor.java:118)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:102)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy179.prepare(Unknown Source)
+	at org.apache.ibatis.executor.SimpleExecutor.prepareStatement(SimpleExecutor.java:90)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:64)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110)
+	at com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor.intercept(MybatisPlusInterceptor.java:81)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy178.query(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.ibatis.plugin.Invocation.proceed(Invocation.java:61)
+	at org.co.config.interceptor.SlowSqlInterceptor.intercept(SlowSqlInterceptor.java:64)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:59)
+	at jdk.proxy2/jdk.proxy2.$Proxy178.query(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	... 70 more
+, method=GET, url=/admin/auth/permissions, params=_t=1764235336209, ip=127.0.0.1, userAgent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36, handleStatus=0, handler=null, handleTime=null, handleRemark=null)
+记录时间: 2025-11-27 16:22:19
+===================================
+2025-11-27 16:57:50.111 [http-nio-8080-exec-3] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1407 ms (阈值: 1000 ms)
+超时时间: 407 ms
+Mapper 方法: org.co.service.mapper.SysRoleMapper.selectList
+SQL 语句: SELECT id,name,code,sort,status,remark,version,tenant_id,deleted,create_time,update_time FROM sys_role WHERE deleted=0 AND (deleted = ?) ORDER BY sort ASC
+SQL 参数: {"ew":{"paramNameValuePairs":{"MPGENVAL1":0},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"deleted"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL2}"}],"groupBy":[],"having":[],"orderBy":[{"sqlSegment":"sort ASC"}],"sqlSegment":"(deleted = #{ew.paramNameValuePairs.MPGENVAL1}) ORDER BY sort ASC"},"entityClass":null,"sqlSelect":null,"sqlSegment":"(deleted = #{ew.paramNameValuePairs.MPGENVAL1}) ORDER BY sort ASC","useAnnotationOrderBy":false,"customSqlSegment":"WHERE (deleted = #{ew.paramNameValuePairs.MPGENVAL1}) ORDER BY sort ASC","nonEmptyOfNormal":true,"targetSql":"(deleted = ?) ORDER BY sort ASC","nonEmptyOfEntity":false,"emptyOfEntity":true,"emptyOfNormal":false,"emptyOfWhere":false,"nonEmptyOfWhere":true,"sqlSet":null},"page":{"records":[],"total":2,"size":10,"current":1,"pages":1},"param1":{"records":[],"total":2,"size":10,"current":1,"pages":1},"param2":{"paramNameValuePairs":{"MPGENVAL2":0,"MPGENVAL1":0},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"deleted"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL3}"}],"groupBy":[],"having":[],"orderBy":[{"sqlSegment":"sort ASC"}],"sqlSegment":"(deleted = #{ew.paramNameValuePairs.MPGENVAL1}) ORDER BY sort ASC"},"entityClass":null,"sqlSelect":null,"sqlSegment":"(deleted = #{ew.paramNameValuePairs.MPGENVAL1}) ORDER BY sort ASC","useAnnotationOrderBy":false,"customSqlSegment":"WHERE (deleted = #{ew.paramNameValuePairs.MPGENVAL1}) ORDER BY sort ASC","nonEmptyOfNormal":true,"targetSql":"(deleted = ?) ORDER BY sort ASC","nonEmptyOfEntity":false,"emptyOfEntity":true,"emptyOfNormal":false,"emptyOfWhere":false,"nonEmptyOfWhere":true,"sqlSet":null}}
+记录时间: 2025-11-27 16:57:50
+===================================
+2025-11-27 16:57:50.112 [http-nio-8080-exec-2] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1407 ms (阈值: 1000 ms)
+超时时间: 407 ms
+Mapper 方法: org.co.service.mapper.SysUserMapper.selectList
+SQL 语句: SELECT id,username,password,nickname,avatar,email,phone,status,remark,version,tenant_id,deleted,create_time,update_time FROM sys_user WHERE deleted=0 AND (deleted = ?) ORDER BY create_time DESC
+SQL 参数: {"ew":{"paramNameValuePairs":{"MPGENVAL1":0},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"deleted"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL2}"}],"groupBy":[],"having":[],"orderBy":[{"sqlSegment":"create_time DESC"}],"sqlSegment":"(deleted = #{ew.paramNameValuePairs.MPGENVAL1}) ORDER BY create_time DESC"},"entityClass":null,"sqlSelect":null,"sqlSegment":"(deleted = #{ew.paramNameValuePairs.MPGENVAL1}) ORDER BY create_time DESC","useAnnotationOrderBy":false,"customSqlSegment":"WHERE (deleted = #{ew.paramNameValuePairs.MPGENVAL1}) ORDER BY create_time DESC","nonEmptyOfNormal":true,"targetSql":"(deleted = ?) ORDER BY create_time DESC","nonEmptyOfEntity":false,"emptyOfEntity":true,"emptyOfNormal":false,"emptyOfWhere":false,"nonEmptyOfWhere":true,"sqlSet":null},"page":{"records":[],"total":1,"size":10,"current":1,"pages":1},"param1":{"records":[],"total":1,"size":10,"current":1,"pages":1},"param2":{"paramNameValuePairs":{"MPGENVAL2":0,"MPGENVAL1":0},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"deleted"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL3}"}],"groupBy":[],"having":[],"orderBy":[{"sqlSegment":"create_time DESC"}],"sqlSegment":"(deleted = #{ew.paramNameValuePairs.MPGENVAL1}) ORDER BY create_time DESC"},"entityClass":null,"sqlSelect":null,"sqlSegment":"(deleted = #{ew.paramNameValuePairs.MPGENVAL1}) ORDER BY create_time DESC","useAnnotationOrderBy":false,"customSqlSegment":"WHERE (deleted = #{ew.paramNameValuePairs.MPGENVAL1}) ORDER BY create_time DESC","nonEmptyOfNormal":true,"targetSql":"(deleted = ?) ORDER BY create_time DESC","nonEmptyOfEntity":false,"emptyOfEntity":true,"emptyOfNormal":false,"emptyOfWhere":false,"nonEmptyOfWhere":true,"sqlSet":null}}
+记录时间: 2025-11-27 16:57:50
+===================================
+2025-11-27 21:01:33.059 [http-nio-8080-exec-6] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1219 ms (阈值: 1000 ms)
+超时时间: 219 ms
+Mapper 方法: org.co.service.mapper.SysPermissionMapper.selectList
+SQL 语句: SELECT id,parent_id,name,code,type,path,component,icon,sort,status,visible,keep_alive,remark,version,tenant_id,deleted,create_time,update_time FROM sys_permission WHERE deleted=0
+SQL 参数: {ew=com.baomidou.mybatisplus.core.toolkit.Wrappers$EmptyWrapper@7837981b, param1=com.baomidou.mybatisplus.core.toolkit.Wrappers$EmptyWrapper@7837981b}
+记录时间: 2025-11-27 21:01:33
+===================================
+2025-11-27 21:01:38.397 [http-nio-8080-exec-5] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1041 ms (阈值: 1000 ms)
+超时时间: 41 ms
+Mapper 方法: org.co.service.mapper.SysRoleMapper.selectList
+SQL 语句: SELECT id,name,code,data_scope,sort,status,remark,version,tenant_id,deleted,create_time,update_time FROM sys_role WHERE deleted=0 AND (id IN (?) AND deleted = ? AND status = ?) ORDER BY sort ASC
+SQL 参数: {"ew":{"paramNameValuePairs":{"MPGENVAL3":1,"MPGENVAL2":0,"MPGENVAL1":1},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"id"},"IN",{"sqlSegment":"(#{ew.paramNameValuePairs.MPGENVAL4})"},"AND",{"sqlSegment":"deleted"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL5}"},"AND",{"sqlSegment":"status"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL6}"}],"groupBy":[],"having":[],"orderBy":[{"sqlSegment":"sort ASC"}],"sqlSegment":"(id IN (#{ew.paramNameValuePairs.MPGENVAL1}) AND deleted = #{ew.paramNameValuePairs.MPGENVAL2} AND status = #{ew.paramNameValuePairs.MPGENVAL3}) ORDER BY sort ASC"},"entityClass":null,"sqlSelect":null,"sqlSegment":"(id IN (#{ew.paramNameValuePairs.MPGENVAL1}) AND deleted = #{ew.paramNameValuePairs.MPGENVAL2} AND status = #{ew.paramNameValuePairs.MPGENVAL3}) ORDER BY sort ASC","useAnnotationOrderBy":false,"nonEmptyOfNormal":true,"targetSql":"(id IN (?) AND deleted = ? AND status = ?) ORDER BY sort ASC","nonEmptyOfEntity":false,"nonEmptyOfWhere":true,"emptyOfNormal":false,"emptyOfWhere":false,"emptyOfEntity":true,"customSqlSegment":"WHERE (id IN (#{ew.paramNameValuePairs.MPGENVAL1}) AND deleted = #{ew.paramNameValuePairs.MPGENVAL2} AND status = #{ew.paramNameValuePairs.MPGENVAL3}) ORDER BY sort ASC","sqlSet":null},"param1":{"paramNameValuePairs":{"MPGENVAL3":1,"MPGENVAL2":0,"MPGENVAL1":1,"MPGENVAL6":1,"MPGENVAL5":0,"MPGENVAL4":1},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[{"sqlSegment":"id"},"IN",{"sqlSegment":"(#{ew.paramNameValuePairs.MPGENVAL7})"},"AND",{"sqlSegment":"deleted"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL8}"},"AND",{"sqlSegment":"status"},"EQ",{"sqlSegment":"#{ew.paramNameValuePairs.MPGENVAL9}"}],"groupBy":[],"having":[],"orderBy":[{"sqlSegment":"sort ASC"}],"sqlSegment":"(id IN (#{ew.paramNameValuePairs.MPGENVAL1}) AND deleted = #{ew.paramNameValuePairs.MPGENVAL2} AND status = #{ew.paramNameValuePairs.MPGENVAL3}) ORDER BY sort ASC"},"entityClass":null,"sqlSelect":null,"sqlSegment":"(id IN (#{ew.paramNameValuePairs.MPGENVAL1}) AND deleted = #{ew.paramNameValuePairs.MPGENVAL2} AND status = #{ew.paramNameValuePairs.MPGENVAL3}) ORDER BY sort ASC","useAnnotationOrderBy":false,"nonEmptyOfNormal":true,"targetSql":"(id IN (?) AND deleted = ? AND status = ?) ORDER BY sort ASC","nonEmptyOfEntity":false,"nonEmptyOfWhere":true,"emptyOfNormal":false,"emptyOfWhere":false,"emptyOfEntity":true,"customSqlSegment":"WHERE (id IN (#{ew.paramNameValuePairs.MPGENVAL1}) AND deleted = #{ew.paramNameValuePairs.MPGENVAL2} AND status = #{ew.paramNameValuePairs.MPGENVAL3}) ORDER BY sort ASC","sqlSet":null}}
+记录时间: 2025-11-27 21:01:38
+===================================
+2025-11-27 21:01:38.531 [http-nio-8080-exec-5] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1932 ms (阈值: 1000 ms)
+超时时间: 932 ms
+Mapper 方法: org.co.service.mapper.H5UserMapper.selectList
+SQL 语句: SELECT id,username,password,nickname,avatar,email,phone,gender,birthday,status,last_login_time,last_login_ip,register_ip,version,tenant_id,deleted,create_time,update_time FROM h5_user WHERE deleted=0 ORDER BY create_time DESC
+SQL 参数: {"ew":{"paramNameValuePairs":{},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[],"groupBy":[],"having":[],"orderBy":[{"sqlSegment":"create_time DESC"}],"sqlSegment":" ORDER BY create_time DESC"},"entityClass":null,"sqlSelect":null,"sqlSegment":" ORDER BY create_time DESC","useAnnotationOrderBy":false,"nonEmptyOfNormal":false,"targetSql":" ORDER BY create_time DESC","nonEmptyOfEntity":false,"nonEmptyOfWhere":false,"emptyOfNormal":true,"emptyOfWhere":true,"emptyOfEntity":true,"customSqlSegment":" ORDER BY create_time DESC","sqlSet":null},"page":{"records":[],"total":0,"size":10,"current":1,"pages":0},"param1":{"records":[],"total":0,"size":10,"current":1,"pages":0},"param2":{"paramNameValuePairs":{},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[],"groupBy":[],"having":[],"orderBy":[{"sqlSegment":"create_time DESC"}],"sqlSegment":" ORDER BY create_time DESC"},"entityClass":null,"sqlSelect":null,"sqlSegment":" ORDER BY create_time DESC","useAnnotationOrderBy":false,"nonEmptyOfNormal":false,"targetSql":" ORDER BY create_time DESC","nonEmptyOfEntity":false,"nonEmptyOfWhere":false,"emptyOfNormal":true,"emptyOfWhere":true,"emptyOfEntity":true,"customSqlSegment":" ORDER BY create_time DESC","sqlSet":null}}
+记录时间: 2025-11-27 21:01:38
+===================================
+2025-11-27 21:01:55.579 [http-nio-8080-exec-3] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1365 ms (阈值: 1000 ms)
+超时时间: 365 ms
+Mapper 方法: org.co.service.mapper.SysErrorLogMapper.selectList
+SQL 语句: SELECT id,user_id,username,error_type,error_message,error_stack,method,url,params,ip,user_agent,handle_status,handler,handle_time,handle_remark,version,tenant_id,deleted,create_time,update_time FROM sys_error_log WHERE deleted=0 ORDER BY create_time DESC
+SQL 参数: {"ew":{"paramNameValuePairs":{},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[],"groupBy":[],"having":[],"orderBy":[{"sqlSegment":"create_time DESC"}],"sqlSegment":" ORDER BY create_time DESC"},"entityClass":null,"sqlSelect":null,"sqlSegment":" ORDER BY create_time DESC","useAnnotationOrderBy":false,"nonEmptyOfNormal":false,"targetSql":" ORDER BY create_time DESC","nonEmptyOfEntity":false,"nonEmptyOfWhere":false,"emptyOfNormal":true,"emptyOfWhere":true,"emptyOfEntity":true,"customSqlSegment":" ORDER BY create_time DESC","sqlSet":null},"page":{"records":[],"total":15,"size":10,"current":1,"pages":2},"param1":{"records":[],"total":15,"size":10,"current":1,"pages":2},"param2":{"paramNameValuePairs":{},"paramAlias":"ew","sqlComment":null,"sqlFirst":null,"entity":null,"expression":{"normal":[],"groupBy":[],"having":[],"orderBy":[{"sqlSegment":"create_time DESC"}],"sqlSegment":" ORDER BY create_time DESC"},"entityClass":null,"sqlSelect":null,"sqlSegment":" ORDER BY create_time DESC","useAnnotationOrderBy":false,"nonEmptyOfNormal":false,"targetSql":" ORDER BY create_time DESC","nonEmptyOfEntity":false,"nonEmptyOfWhere":false,"emptyOfNormal":true,"emptyOfWhere":true,"emptyOfEntity":true,"customSqlSegment":" ORDER BY create_time DESC","sqlSet":null}}
+记录时间: 2025-11-27 21:01:55
+===================================
+2025-11-27 21:03:03.188 [http-nio-8080-exec-3] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1781 ms (阈值: 1000 ms)
+超时时间: 781 ms
+Mapper 方法: org.co.service.mapper.SysPermissionMapper.selectList
+SQL 语句: SELECT id,parent_id,name,code,type,path,component,icon,sort,status,visible,keep_alive,remark,version,tenant_id,deleted,create_time,update_time FROM sys_permission WHERE deleted=0
+SQL 参数: {ew=com.baomidou.mybatisplus.core.toolkit.Wrappers$EmptyWrapper@7837981b, param1=com.baomidou.mybatisplus.core.toolkit.Wrappers$EmptyWrapper@7837981b}
+记录时间: 2025-11-27 21:03:03
+===================================
+2025-11-27 21:03:51.212 [http-nio-8080-exec-10] WARN  slow-sql - 
+========== 慢 SQL 警告 ==========
+执行时间: 1253 ms (阈值: 1000 ms)
+超时时间: 253 ms
+Mapper 方法: org.co.service.mapper.SysPermissionMapper.selectList
+SQL 语句: SELECT id,parent_id,name,code,type,path,component,icon,sort,status,visible,keep_alive,remark,version,tenant_id,deleted,create_time,update_time FROM sys_permission WHERE deleted=0
+SQL 参数: {ew=com.baomidou.mybatisplus.core.toolkit.Wrappers$EmptyWrapper@7837981b, param1=com.baomidou.mybatisplus.core.toolkit.Wrappers$EmptyWrapper@7837981b}
+记录时间: 2025-11-27 21:03:51
+===================================

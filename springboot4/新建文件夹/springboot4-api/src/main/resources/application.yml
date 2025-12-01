@@ -1,0 +1,15 @@
+server:
+  port: 8082
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: springboot4-api
+  profiles:
+    active: dev
+  config:
+    import:
+      - classpath:application-shared.yml
+      - optional:file:./config/application-shared.yml
+

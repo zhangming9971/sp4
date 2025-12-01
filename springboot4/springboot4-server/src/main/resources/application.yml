@@ -1,0 +1,18 @@
+server:
+  port: 8080
+  servlet:
+    # 不设置 context-path，因为 admin 和 api 已经通过路径前缀区分
+    # context-path: /
+
+spring:
+  application:
+    name: springboot4-server
+  profiles:
+    active: dev
+  config:
+    import:
+      - classpath:application-shared.yml
+      - optional:file:./config/application-shared.yml
+      - classpath:application-${spring.profiles.active}.yml
+      - optional:file:./config/application-${spring.profiles.active}.yml
+

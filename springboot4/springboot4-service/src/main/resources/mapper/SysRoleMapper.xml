@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.co.service.mapper.SysRoleMapper">
+    
+    <!-- 注意：selectRolesByUserId 方法已移除，改为使用 Java 代码进行多步单表查询 -->
+    <!-- 这样可以避免 IllegalSQLInnerInterceptor 对 JOIN 查询的误判 -->
+    
+</mapper>
+

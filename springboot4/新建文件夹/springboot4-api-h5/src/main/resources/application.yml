@@ -1,0 +1,14 @@
+server:
+  port: 8082
+  servlet:
+    context-path: /api/h5
+
+spring:
+  application:
+    name: springboot4-api-h5
+  profiles:
+    active: dev
+  config:
+    import:
+      - classpath:application-shared.yml
+

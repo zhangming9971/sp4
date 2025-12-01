@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.co.service.mapper.SysPermissionMapper">
+    
+    <!-- 注意：selectPermissionsByUserId 方法已改为在 Service 层使用 Java 代码实现 -->
+    <!-- 使用多步单表查询，避免 IllegalSQLInnerInterceptor 误判 -->
+    
+    <!-- 根据角色ID查询权限列表 -->
+    <select id="selectPermissionsByRoleId" resultType="org.co.framework.entity.SysPermission">
+        SELECT p.*
+        FROM sys_permission p
+        INNER JOIN sys_role_permission rp ON p.id = rp.permission_id
+        WHERE rp.role_id = #{roleId}
+          AND p.deleted = 0
+          AND p.status = 1
+        ORDER BY p.sort ASC
+    </select>
+    
+    <!-- 查询所有菜单权限（树形结构） -->
+    <select id="selectMenuTree" resultType="org.co.framework.entity.SysPermission">
+        SELECT *
+        FROM sys_permission
+        WHERE type = 1
+          AND deleted = 0
+          AND status = 1
+        ORDER BY sort ASC
+    </select>
+    
+</mapper>
+
